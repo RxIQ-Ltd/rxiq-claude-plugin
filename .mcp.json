@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rxiq": {
+      "type": "http",
+      "url": "https://rxiq.co.uk/mcp"
+    }
+  }
+}
