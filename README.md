@@ -9,6 +9,23 @@
   - `prescribing-questions`: finding medicine and place codes, choosing the right tool, comparing places fairly per 1,000 patients, and passing on the caveats behind each figure.
   - `prescribing-dashboards`: planning a dashboard from RxIQ's widgets, drafting it, sharing its link and changing it.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install rxiq --marketplace rxiq-ltd/rxiq-claude-plugin
+```
+
+On older versions of Claude Code, add the marketplace first, then install from it:
+
+```
+/plugin marketplace add rxiq-ltd/rxiq-claude-plugin
+/plugin install rxiq@rxiq
+```
+
+In claude.ai or the Claude desktop app, go to Customize, then Plugins, choose Add, then Add marketplace, and enter `rxiq-ltd/rxiq-claude-plugin`. The plugin's page lists the RxIQ connector under Connectors: add it there if Claude doesn't connect it for you.
+
 ## What it runs, sends and fetches
 
 The plugin runs nothing on your computer. The skills are written instructions only.

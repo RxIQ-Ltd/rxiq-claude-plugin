@@ -1,0 +1,14 @@
+{
+  "name": "rxiq",
+  "description": "RxIQ's plugin for Claude: NHS England primary care prescribing data, with skills for answering prescribing questions and building prescribing dashboards.",
+  "owner": {
+    "name": "RxIQ Ltd",
+    "email": "contact@rxiq.co.uk"
+  },
+  "plugins": [
+    {
+      "name": "rxiq",
+      "source": "./"
+    }
+  ]
+}
