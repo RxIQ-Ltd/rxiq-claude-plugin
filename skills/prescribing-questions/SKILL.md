@@ -46,7 +46,7 @@ Before answering about the "latest", "current" or "this year", call `data_status
 ## Compare fairly
 
 - Places differ in size. Compare them per 1,000 registered patients unless the person asks for totals.
-- Per-1,000 figures count only the months that have registered patient counts. When that is fewer months than the period, the answer names them in `period.per_1000`: pass it on.
+- When `period.per_1000` says per-1,000 figures cover fewer months than the period, pass it on.
 - Say whether a rate is for the whole period (`_in_period`) or the average month (`_per_month`). A one-month period has only the first.
 - Say which cost a figure is. Actual cost is the closer measure of what the NHS paid. Net ingredient cost (NIC) is the list price before discounts. Price concessions are already inside NIC: don't add them on top.
 - Compare quantities only within one unit group: tablets with tablets, millilitres with millilitres.

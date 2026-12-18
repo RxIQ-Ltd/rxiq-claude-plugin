@@ -1,7 +1,7 @@
 {
   "name": "rxiq",
   "displayName": "RxIQ",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "NHS England primary care prescribing data: spend and trends by medicine, ICB, PCN and GP practice, with clinical measures, Drug Tariff prices, concessions and ICB intelligence reports. Includes skills for answering prescribing questions and building prescribing dashboards.",
   "author": {
     "name": "RxIQ Ltd",
